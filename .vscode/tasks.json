@@ -1,0 +1,58 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "开发：启动本地预览",
+      "type": "shell",
+      "command": "npm run dev",
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "构建：前端",
+      "type": "shell",
+      "command": "npm run build",
+      "problemMatcher": "$tsc"
+    },
+    {
+      "label": "测试：数据与筛选",
+      "type": "shell",
+      "command": "npm run test",
+      "problemMatcher": []
+    },
+    {
+      "label": "AWS CDK：安装基础设施依赖",
+      "type": "shell",
+      "command": "npm run infra:install",
+      "problemMatcher": []
+    },
+    {
+      "label": "AWS CDK：合成与校验",
+      "type": "shell",
+      "command": "npm run cdk:synth",
+      "problemMatcher": []
+    },
+    {
+      "label": "AWS CDK：查看变更",
+      "type": "shell",
+      "command": "npm run cdk:diff",
+      "problemMatcher": []
+    },
+    {
+      "label": "AWS CDK：部署站点",
+      "type": "shell",
+      "command": "npm run cdk:deploy",
+      "problemMatcher": []
+    },
+    {
+      "label": "验证：构建、测试、CDK 合成",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "构建：前端",
+        "测试：数据与筛选",
+        "AWS CDK：合成与校验"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

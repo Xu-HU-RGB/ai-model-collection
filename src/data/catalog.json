@@ -1,0 +1,1414 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15",
+  "companies": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "aliases": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "aliases": [
+        "Claude"
+      ],
+      "sortOrder": 2
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "aliases": [
+        "Gemini",
+        "谷歌"
+      ],
+      "sortOrder": 3
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "aliases": [
+        "深度求索"
+      ],
+      "sortOrder": 4
+    },
+    {
+      "id": "qwen",
+      "name": "通义千问",
+      "aliases": [
+        "Qwen",
+        "阿里巴巴",
+        "Alibaba"
+      ],
+      "sortOrder": 5
+    },
+    {
+      "id": "zai",
+      "name": "智谱",
+      "aliases": [
+        "Z.ai",
+        "Zhipu",
+        "GLM"
+      ],
+      "sortOrder": 6
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "aliases": [
+        "月之暗面",
+        "Moonshot"
+      ],
+      "sortOrder": 7
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "aliases": [
+        "mini max"
+      ],
+      "sortOrder": 8
+    }
+  ],
+  "models": [
+    {
+      "id": "gpt-6-2-sol",
+      "companyId": "openai",
+      "name": "GPT-6.2 Sol",
+      "aliases": [
+        "gpt-6.2-sol",
+        "Sol"
+      ],
+      "summary": "适合日常专业工作的均衡主力模型",
+      "scenarios": [
+        "office",
+        "coding",
+        "agents"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "覆盖日常专业工作与多步骤任务",
+        "支持文本与图像输入",
+        "标准 API 价格低于同系列 Astra"
+      ],
+      "cons": [
+        "不是同系列最高能力档",
+        "重要输出仍需要人工核查"
+      ],
+      "officialUrl": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "sources": [
+        {
+          "title": "OpenAI：GPT-6.2 Astra 与 Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "title": "OpenAI：Model Release Notes（2026-11-17）",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/2"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "companyId": "openai",
+      "name": "GPT-6.3 Astra",
+      "aliases": [
+        "gpt-6.3-astra",
+        "Astra"
+      ],
+      "summary": "面向复杂编程、视觉设计与专业工作的旗舰模型",
+      "scenarios": [
+        "coding",
+        "reasoning",
+        "research",
+        "agents",
+        "multimodal"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "面向高难度编程、视觉设计与专业工作",
+        "原生支持音频、视频与图像理解，适合多模态分析"
+      ],
+      "cons": [
+        "标准 API 价格高于同系列 Sol",
+        "简单任务未必需要此档能力"
+      ],
+      "officialUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sources": [
+        {
+          "title": "OpenAI：推出 GPT-6.3 Astra",
+          "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "title": "OpenAI：Model Release Notes（2026-12-11）",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/3"
+    },
+    {
+      "id": "claude-fable-5-2",
+      "companyId": "anthropic",
+      "name": "Claude Fable 5.2",
+      "aliases": [
+        "Fable 5.2",
+        "claude-fable"
+      ],
+      "summary": "面向高难度编程与专业知识工作的旗舰选择",
+      "scenarios": [
+        "coding",
+        "reasoning",
+        "office"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "适合复杂技术工作和高要求任务",
+        "面向专业技术场景做了清晰定位"
+      ],
+      "cons": [
+        "访问套餐与 API 计费需要按渠道核对",
+        "普通短问答未必需要旗舰档"
+      ],
+      "officialUrl": "https://www.anthropic.com/claude/fable",
+      "sources": [
+        {
+          "title": "Anthropic：Claude Fable",
+          "url": "https://www.anthropic.com/claude/fable"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/4"
+    },
+    {
+      "id": "claude-opus-5-5",
+      "companyId": "anthropic",
+      "name": "Claude Opus 5.5",
+      "aliases": [
+        "Opus 5.5",
+        "claude-opus"
+      ],
+      "summary": "侧重智能体编程与知识工作的高能力模型",
+      "scenarios": [
+        "coding",
+        "agents",
+        "reasoning"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "覆盖智能体编程和知识工作",
+        "适合复杂、多阶段的开发任务"
+      ],
+      "cons": [
+        "不应默认理解为最低成本档",
+        "上线前需要复核套餐与渠道"
+      ],
+      "officialUrl": "https://www.anthropic.com/news",
+      "sources": [
+        {
+          "title": "Anthropic News",
+          "url": "https://www.anthropic.com/news"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/5"
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "companyId": "anthropic",
+      "name": "Claude Haiku 5.5",
+      "aliases": [
+        "Haiku 5.5",
+        "claude-haiku"
+      ],
+      "summary": "适合摘要、高频轻量任务和子任务处理",
+      "scenarios": [
+        "office",
+        "writing",
+        "agents"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "定位快速、轻量，适合高频调用",
+        "适合子任务和摘要类工作"
+      ],
+      "cons": [
+        "不能因为速度快就假定适合最复杂推理",
+        "复杂任务需要单独验证效果"
+      ],
+      "officialUrl": "https://www.anthropic.com/news",
+      "sources": [
+        {
+          "title": "Anthropic News",
+          "url": "https://www.anthropic.com/news"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 3,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/6"
+    },
+    {
+      "id": "gemini-4-carbon",
+      "companyId": "google",
+      "name": "Gemini 4 Carbon",
+      "aliases": [
+        "Gemini Carbon",
+        "Carbon"
+      ],
+      "summary": "面向高级推理与长流程智能体任务",
+      "scenarios": [
+        "reasoning",
+        "agents",
+        "research"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "官方将其定位为同组模型中推理能力较强的一档",
+        "适合长流程与复杂智能体任务"
+      ],
+      "cons": [
+        "部分 API 与产品入口有付费或套餐条件",
+        "复杂任务仍需实际验证"
+      ],
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "sources": [
+        {
+          "title": "Google：Gemini 4 builders projects",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/7"
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "companyId": "google",
+      "name": "Gemini 4 Hydrogen",
+      "aliases": [
+        "Gemini Hydrogen",
+        "Hydrogen"
+      ],
+      "summary": "面向快速执行与日常编程的 Gemini 4 型号",
+      "scenarios": [
+        "coding",
+        "office",
+        "agents"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "适合快速执行和日常工作",
+        "官方提供的体验入口较广"
+      ],
+      "cons": [
+        "定位并非最高难度推理档",
+        "复杂任务仍需要验证"
+      ],
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "sources": [
+        {
+          "title": "Google：Gemini 4 builders projects",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/8"
+    },
+    {
+      "id": "gemini-4-neon",
+      "companyId": "google",
+      "name": "Gemini 4 Neon",
+      "aliases": [
+        "Gemini Neon",
+        "Neon"
+      ],
+      "summary": "兼顾能力与速度，并支持调整思考等级",
+      "scenarios": [
+        "reasoning",
+        "office",
+        "coding"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "定位介于 Carbon 与 Hydrogen 之间",
+        "支持按任务调整思考等级"
+      ],
+      "cons": [
+        "API 与应用端访问条件不同",
+        "不能把一个入口的权益套用到全部渠道"
+      ],
+      "officialUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "sources": [
+        {
+          "title": "Google：Gemini 4 builders projects",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 3,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/9"
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "companyId": "deepseek",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "aliases": [
+        "deepseek-flash",
+        "V4.1 Flash",
+        "1214"
+      ],
+      "summary": "支持思考模式与视觉输入、强化长程智能体与电脑操作的快速型号",
+      "scenarios": [
+        "office",
+        "reasoning",
+        "coding",
+        "agents"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "支持思考与非思考模式，覆盖通用文本与视觉输入",
+        "长程任务智能体能力增强，并行工具调用缩短端到端耗时",
+        "支持在授权后后台读取屏幕并操作电脑的 Computer Use 工作流"
+      ],
+      "cons": [
+        "第三方平台可能仍固定 1017 构建，需核对实际 checkpoint",
+        "API 别名可能变化，应同时记录具体版本"
+      ],
+      "officialUrl": "https://api-docs.deepseek.com/news/news261214/",
+      "sources": [
+        {
+          "title": "DeepSeek：DeepSeek-V4.1-Flash-1214 Release",
+          "url": "https://api-docs.deepseek.com/news/news261214/"
+        },
+        {
+          "title": "DeepSeek：Change Log（2026-12-14）",
+          "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+          "title": "DeepSeek：Models & Pricing",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+        }
+      ],
+      "verifiedAt": "2026-12-15",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/10"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "companyId": "deepseek",
+      "name": "DeepSeek-V4-Pro-0813",
+      "aliases": [
+        "deepseek-v4-pro",
+        "V4 Pro",
+        "0813"
+      ],
+      "summary": "面向文本推理、工具调用和结构化输出",
+      "scenarios": [
+        "reasoning",
+        "coding",
+        "agents"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "覆盖文本推理和工具调用",
+        "支持结构化输出"
+      ],
+      "cons": [
+        "官方资料标明不支持视觉输入",
+        "不应作为看图任务的首选"
+      ],
+      "officialUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "sources": [
+        {
+          "title": "DeepSeek：Models & Pricing",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/11"
+    },
+    {
+      "id": "qwen4-max",
+      "companyId": "qwen",
+      "name": "Qwen4-Max",
+      "aliases": [
+        "qwen4-max",
+        "通义千问 Max"
+      ],
+      "summary": "覆盖复杂推理、编程和视觉理解的主推型号",
+      "scenarios": [
+        "reasoning",
+        "coding",
+        "multimodal"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "覆盖复杂推理与编程",
+        "支持视觉理解"
+      ],
+      "cons": [
+        "不应默认理解为最低成本选项",
+        "调用前需要核对当前计费"
+      ],
+      "officialUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+      "sources": [
+        {
+          "title": "阿里云：Select Model",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/models"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/12"
+    },
+    {
+      "id": "qwen3-7-plus",
+      "companyId": "qwen",
+      "name": "Qwen3.7-Plus",
+      "aliases": [
+        "qwen3.7-plus",
+        "通义千问 Plus"
+      ],
+      "summary": "强调能力、速度与成本平衡的通用工作型号",
+      "scenarios": [
+        "office",
+        "coding",
+        "multimodal"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "覆盖通用工作和视觉理解",
+        "适合作为能力与成本的平衡选项"
+      ],
+      "cons": [
+        "不以单一维度极致表现为定位",
+        "仍需按实际任务验证效果"
+      ],
+      "officialUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+      "sources": [
+        {
+          "title": "阿里云：Select Model",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/models"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/13"
+    },
+    {
+      "id": "qwen3-8-flash",
+      "companyId": "qwen",
+      "name": "Qwen3.8-Flash",
+      "aliases": [
+        "qwen3.8-flash",
+        "通义千问 Flash"
+      ],
+      "summary": "面向快速文本任务与成本敏感场景",
+      "scenarios": [
+        "office",
+        "writing",
+        "agents"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "强调快速执行",
+        "适合成本敏感的高频任务"
+      ],
+      "cons": [
+        "能力不能直接等同于 Max",
+        "不应与 Omni 版本混为一谈"
+      ],
+      "officialUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+      "sources": [
+        {
+          "title": "阿里云：Select Model",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/models"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 3,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/14"
+    },
+    {
+      "id": "qwen3-8-omni-flash",
+      "companyId": "qwen",
+      "name": "Qwen3.8-Omni-Flash",
+      "aliases": [
+        "qwen3.8-omni-flash",
+        "Qwen Omni"
+      ],
+      "summary": "面向多模态输入与实时变体场景",
+      "scenarios": [
+        "multimodal",
+        "office",
+        "agents"
+      ],
+      "modalities": [
+        "text",
+        "vision",
+        "audio"
+      ],
+      "pros": [
+        "专为多模态内容理解设计",
+        "提供独立实时变体"
+      ],
+      "cons": [
+        "实时、非实时和语音输出的接口说明不同",
+        "不能写成所有模态都可以任意互转"
+      ],
+      "officialUrl": "https://www.alibabacloud.com/help/en/model-studio/models",
+      "sources": [
+        {
+          "title": "阿里云：Select Model",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/models"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 4,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/15"
+    },
+    {
+      "id": "glm-5-4",
+      "companyId": "zai",
+      "name": "GLM-5.4",
+      "aliases": [
+        "GLM 5.4",
+        "智谱 GLM"
+      ],
+      "summary": "突出通用编程与复杂开发任务的旗舰型号",
+      "scenarios": [
+        "coding",
+        "agents",
+        "reasoning"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "官方当前旗舰定位",
+        "突出通用编程能力"
+      ],
+      "cons": [
+        "官方定位不等于独立实测结论",
+        "实际项目表现仍需验证"
+      ],
+      "officialUrl": "https://docs.z.ai/guides/overview/overview",
+      "sources": [
+        {
+          "title": "Z.ai：Overview",
+          "url": "https://docs.z.ai/guides/overview/overview"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/16"
+    },
+    {
+      "id": "glm-5-3-flash",
+      "companyId": "zai",
+      "name": "GLM-5.3-Flash",
+      "aliases": [
+        "GLM 5.3 Flash",
+        "glm-5.3-flash"
+      ],
+      "summary": "兼顾多模态理解与成本敏感任务",
+      "scenarios": [
+        "multimodal",
+        "office",
+        "coding"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "强调较低成本下的能力表现",
+        "覆盖多模态理解"
+      ],
+      "cons": [
+        "宣传中的跨厂商对标不能当作已证实排名",
+        "仍应按任务验证"
+      ],
+      "officialUrl": "https://docs.z.ai/guides/overview/overview",
+      "sources": [
+        {
+          "title": "Z.ai：Overview",
+          "url": "https://docs.z.ai/guides/overview/overview"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/17"
+    },
+    {
+      "id": "glm-5-3-flashx",
+      "companyId": "zai",
+      "name": "GLM-5.3-FlashX",
+      "aliases": [
+        "GLM 5.3 FlashX",
+        "glm-5.3-flashx"
+      ],
+      "summary": "更关注推理输出速度的 Flash 变体",
+      "scenarios": [
+        "reasoning",
+        "office",
+        "agents"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "定位突出推理输出速度",
+        "适合对响应速度敏感的任务"
+      ],
+      "cons": [
+        "宣传速度不等于所有提示和地区下的实际延迟",
+        "高负载场景需要实测"
+      ],
+      "officialUrl": "https://docs.z.ai/guides/overview/overview",
+      "sources": [
+        {
+          "title": "Z.ai：Overview",
+          "url": "https://docs.z.ai/guides/overview/overview"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 3,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/18"
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "companyId": "kimi",
+      "name": "Kimi K3.1 Pro",
+      "aliases": [
+        "kimi-k3.1-pro",
+        "Kimi K3.1"
+      ],
+      "summary": "覆盖编程、长上下文和研究工作的新系列旗舰",
+      "scenarios": [
+        "coding",
+        "research",
+        "reasoning"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "面向编程和研究等专业场景",
+        "支持长上下文工作"
+      ],
+      "cons": [
+        "长上下文容量不等于每个事实都能正确检索",
+        "重要内容仍需要核查"
+      ],
+      "officialUrl": "https://platform.kimi.ai/docs/get-your-api-key",
+      "sources": [
+        {
+          "title": "Kimi：Quickstart",
+          "url": "https://platform.kimi.ai/docs/get-your-api-key"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/19"
+    },
+    {
+      "id": "kimi-k3-1-pro-highspeed",
+      "companyId": "kimi",
+      "name": "Kimi K3.1 Pro Highspeed",
+      "aliases": [
+        "kimi-k3.1-pro-highspeed",
+        "Kimi Highspeed"
+      ],
+      "summary": "更关注输出速度的专业任务型号",
+      "scenarios": [
+        "coding",
+        "research",
+        "agents"
+      ],
+      "modalities": [
+        "text"
+      ],
+      "pros": [
+        "官方描述为相同能力的高速变体",
+        "适合响应速度敏感的专业任务"
+      ],
+      "cons": [
+        "不是单独一代更强模型",
+        "高速收益与计费应按实际请求确认"
+      ],
+      "officialUrl": "https://platform.kimi.ai/docs/get-your-api-key",
+      "sources": [
+        {
+          "title": "Kimi：Quickstart",
+          "url": "https://platform.kimi.ai/docs/get-your-api-key"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/20"
+    },
+    {
+      "id": "minimax-m4",
+      "companyId": "minimax",
+      "name": "MiniMax-M4",
+      "aliases": [
+        "MiniMax M4",
+        "M4"
+      ],
+      "summary": "覆盖多模态、长流程编程和长上下文的开放权重旗舰",
+      "scenarios": [
+        "multimodal",
+        "coding",
+        "agents"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "官方列为开放权重旗舰",
+        "覆盖多模态与长流程编程"
+      ],
+      "cons": [
+        "开放权重不等于普通电脑可以本地运行",
+        "部署资源与许可仍需核查"
+      ],
+      "officialUrl": "https://platform.minimax.io/docs/guides/models-intro",
+      "sources": [
+        {
+          "title": "MiniMax：Models",
+          "url": "https://platform.minimax.io/docs/guides/models-intro"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 1,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/21"
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "companyId": "minimax",
+      "name": "MiniMax-M3.1-Flash",
+      "aliases": [
+        "MiniMax M3.1 Flash",
+        "M3.1 Flash"
+      ],
+      "summary": "覆盖多模态编程并支持可调思考深度",
+      "scenarios": [
+        "coding",
+        "multimodal",
+        "reasoning"
+      ],
+      "modalities": [
+        "text",
+        "vision"
+      ],
+      "pros": [
+        "覆盖多模态编程",
+        "支持可调思考深度"
+      ],
+      "cons": [
+        "Flash 名称不代表一定比所有竞品便宜",
+        "速度需要按实际负载验证"
+      ],
+      "officialUrl": "https://platform.minimax.io/docs/guides/models-intro",
+      "sources": [
+        {
+          "title": "MiniMax：Models",
+          "url": "https://platform.minimax.io/docs/guides/models-intro"
+        }
+      ],
+      "verifiedAt": "2026-12-09",
+      "availability": "available",
+      "sortOrder": 2,
+      "discussionUrl": "https://github.com/Xu-HU-RGB/ai-model-notes/discussions/22"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-gpt-6-2-sol-1",
+      "modelId": "gpt-6-2-sol",
+      "title": "GPT-6.2 Sol cache hits briefly drop to zero on `/v1/responses`",
+      "url": "https://github.com/openai/codex/issues/63302",
+      "kind": "issue",
+      "summary": "用户用合成数据在 /v1/responses 上复现：连续调用中缓存命中会突然归零，而请求前缀 SHA-256 与缓存键完全一致，几秒后又恢复，怀疑是用量上报而非真实 miss。",
+      "appliesTo": "Codex CLI / Pi 1.6.0（openai/gpt-6.2-sol，Responses API）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gpt-6-2-sol-2",
+      "modelId": "gpt-6-2-sol",
+      "title": "feat(backend): add GPT-6.2 Sol model",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/pull/16899",
+      "kind": "project",
+      "summary": "AutoGPT 接入 GPT-6.2 Sol 时把目录上下文压到 272K 基础价档，因为其计费模型不支持分段计价；默认模型仍留在 gpt-6.1-sol，等 Codex 宣告新模型后再切。",
+      "appliesTo": "AutoGPT Platform 后端（2026-11 模型目录）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gpt-6-3-astra-1",
+      "modelId": "gpt-6-3-astra",
+      "title": "GPT-6.3 Astra High: Severe usage limit regression after launch — 20% of 5-hour quota consumed in 1 minute",
+      "url": "https://github.com/openai/codex/issues/67899",
+      "kind": "issue",
+      "summary": "ChatGPT Plus 用户在 macOS Codex 桌面版反馈：发布首日额度和效率正常，次日起 High 推理档消耗显著变快；暂停后恢复任务时约 1 分钟用掉 20% 的五小时额度，正常开发约 40 分钟耗尽，而 GPT-6.2 Astra 同类负载可用 3–4 小时。",
+      "appliesTo": "Codex Desktop 26.1209.41427（macOS，ChatGPT Plus，High）",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "id": "exp-gpt-6-3-astra-2",
+      "modelId": "gpt-6-3-astra",
+      "title": "Restore Codex Code Mode for GPT-6.3-Astra and fix cache-write pricing",
+      "url": "https://github.com/garrytan/gstack/pull/5319",
+      "kind": "project",
+      "summary": "gstack 的 Codex 启动器发现旧版 CLI 缺少 gpt-6.3-astra 内置目录时会回退到通用 shell 配置、丢掉 Code Mode 与 patch 工具；项目自动从 gpt-6.2-astra 克隆一个 272K 上下文的 gpt-6.3-astra 条目并通过 -c model_catalog_json 注入，CLI 原生支持后自动跳过，同时按 $10/百万 token 计缓存写入。",
+      "appliesTo": "gstack Codex 启动器与计费表（Codex CLI 0.172.0 / 0.177.3）",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "id": "exp-gpt-6-3-astra-3",
+      "modelId": "gpt-6-3-astra",
+      "title": "[CLI][Linux] Older managed daemon rolls back the model catalog after CLI upgrade, hiding GPT-6.3 Astra",
+      "url": "https://github.com/openai/codex/issues/67565",
+      "kind": "issue",
+      "summary": "Linux 上 CLI 已升到 0.177.3，但 CLI 选择器只见 GPT-6.0；共享缓存 ~/.codex/models_cache.json 在刷新成功 32 秒后被旧托管 daemon 0.157.0 覆盖，而独立 app-server 的 model/list 能看到 6.3、6.2、6。",
+      "appliesTo": "Codex CLI 0.177.3 + 托管 daemon 0.157.0（Linux）",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "id": "exp-claude-fable-5-2-1",
+      "modelId": "claude-fable-5-2",
+      "title": "[Bug] Model \"claude-fable-5-2\" missing from /model list but accepted when set manually",
+      "url": "https://github.com/anthropics/claude-code/issues/108898",
+      "kind": "issue",
+      "summary": "Claude Code 2.1.322 的 /model 选择列表里看不到 claude-fable-5-2，但手动执行 /model claude-fable-5-2 又能切过去，说明前端模型清单与后端可用型号不同步。",
+      "appliesTo": "Claude Code 2.1.322（macOS）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-fable-5-2-2",
+      "modelId": "claude-fable-5-2",
+      "title": "Replay every input field of Anthropic tool search calls, so thinking after a search stays valid",
+      "url": "https://github.com/pydantic/pydantic-ai/pull/13763",
+      "kind": "project",
+      "summary": "pydantic-ai 回放 Anthropic 原生 tool search 时丢了 limit 字段，Fable 5.2 的 thinking block 因签名不匹配报 400；每轮多一次被拒请求并丢掉思考内容。",
+      "appliesTo": "pydantic-ai（Anthropic provider，claude-fable-5-2）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-fable-5-2-3",
+      "modelId": "claude-fable-5-2",
+      "title": "Claude-Fable-5.2-HTML-Files：76 个 HTML 视觉小样与原始提示词",
+      "url": "https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
+      "kind": "project",
+      "summary": "作者用 Fable 5.2 生成 76 个 HTML 视觉小样，连同原始提示词与真实截图一起开源，并按 Fable 5.1 画廊的结构做索引，可作为对比其一次成稿审美的对照集。",
+      "appliesTo": "Claude Fable 5.2（网页 / HTML 生成）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-opus-5-5-1",
+      "modelId": "claude-opus-5-5",
+      "title": "Opus 5.5 leaves parts of a finished task undone and later lists the task as still missing",
+      "url": "https://github.com/anthropics/claude-code/issues/111747",
+      "kind": "issue",
+      "summary": "Opus 5.5 报告功能已完成却留下已知边界情况，再问「还缺什么」时又把刚做完的功能列为待办，得用户反过来指出；同批还有 #111738、#111744 等同样模式的报告。",
+      "appliesTo": "Claude Code（Opus 5.5）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-opus-5-5-2",
+      "modelId": "claude-opus-5-5",
+      "title": "[BUG] Opus 5.5 in long agentic sessions acts on remembered state instead of live state, ignores failing main gate and saved instructions",
+      "url": "https://github.com/anthropics/claude-code/issues/115998",
+      "kind": "issue",
+      "summary": "约 12 小时的长会话里 Opus 5.5 反复按记忆中的状态行动：主分支门禁挂了两小时半仍在排队合并，把通过的发布报成失败，还重跑自动化已执行的任务并覆盖日志。",
+      "appliesTo": "Claude Code CLI（macOS，auto 模式长会话）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-opus-5-5-3",
+      "modelId": "claude-opus-5-5",
+      "title": "Opus 5.5 hallucinates limitations and states them as fact",
+      "url": "https://github.com/anthropics/claude-code/issues/111753",
+      "kind": "issue",
+      "summary": "让 Opus 5.5 列出改动中尚未验证的部分时，它编造了一条限制并当作事实陈述；被追问后它读代码发现结论相反，才承认那是未经查证的猜测。",
+      "appliesTo": "Claude Code（Opus 5.5）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-haiku-5-5-1",
+      "modelId": "claude-haiku-5-5",
+      "title": "[Bug]: Claude Haiku 5.5 returns 400 when a request uses adaptive thinking",
+      "url": "https://github.com/maximhq/bifrost/issues/8155",
+      "kind": "issue",
+      "summary": "Bifrost 把 Haiku 5.5 当旧模型，将 adaptive thinking 改写成 enabled+budget_tokens，Anthropic 直接 400；Claude Code 经它的请求全失败，Sonnet 5.5 不受影响。",
+      "appliesTo": "Bifrost（dev a404aa7e0）+ Claude Code 2.1.294",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-haiku-5-5-2",
+      "modelId": "claude-haiku-5-5",
+      "title": "[Bug] Usage reports 537k cache_creation_input_tokens on single call, exceeding 200k context",
+      "url": "https://github.com/anthropics/claude-code/issues/111950",
+      "kind": "issue",
+      "summary": "headless Agent SDK 跑 Haiku 5.5 时单条消息上报 cache_creation 537270 tokens、总输入 54 万，远超 20 万上下文，同一 message id 在两行 transcript 重复计数。",
+      "appliesTo": "Claude Code 2.1.331（Agent SDK + claude-haiku-5-5）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-claude-haiku-5-5-3",
+      "modelId": "claude-haiku-5-5",
+      "title": "feat(models): add Claude Haiku 5.5 to catalogs, preset mappings, and pricing",
+      "url": "https://github.com/kaitranntt/ccs/pull/1767",
+      "kind": "project",
+      "summary": "ccs 为 Haiku 5.5 补目录与定价：原先落到未知模型兜底价 $3/$15，账单高估约 30 倍；因超 10 万 token 有第二价档而只能按低档计费，PR 里明确注明会少报。",
+      "appliesTo": "ccs（Claude Code 账号/模型切换器）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-carbon-1",
+      "modelId": "gemini-4-carbon",
+      "title": "[Bug] Gemini on Copilot /chat/completions: mid-conversation system messages keep the prefix cache hit rate around 27%",
+      "url": "https://github.com/farion1231/cc-switch/issues/9613",
+      "kind": "issue",
+      "summary": "通过 CC Switch 把 Claude Desktop 接到 Copilot 托管端点跑 gemini-4-carbon，实测 50 次流式请求的加权缓存命中率只有 27%：Claude Code 每轮追加的 system 消息被 Copilot 提升进 systemInstruction，导致前缀失效；同路径 Claude 模型可达 93%–96%。",
+      "appliesTo": "cc-switch 4.0.33 + GitHub Copilot 托管端点（gemini-4-carbon）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-carbon-2",
+      "modelId": "gemini-4-carbon",
+      "title": "feat(gemini): add Gemini 4 Carbon support",
+      "url": "https://github.com/Wei-Shaw/sub2api/pull/8661",
+      "kind": "project",
+      "summary": "sub2api 为 gemini-4-carbon 补中转适配，记录其思考档仅 low/medium/high（不能关闭、不发 thinkingBudget），并按官方价 $2/$10/$0.10（每百万 token）做静态计价，提醒 12 月 1 日价格翻倍需另行更新。",
+      "appliesTo": "sub2api 中转 + Gemini 原生/Antigravity 通道（2026-11 GA）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-hydrogen-1",
+      "modelId": "gemini-4-hydrogen",
+      "title": "github-copilot: Gemini model fails on directory wake/boot with \"does not support Responses API\" before async /models sync finishes",
+      "url": "https://github.com/anomalyco/opencode/issues/63956",
+      "kind": "issue",
+      "summary": "OpenCode 2.3.0 在目录唤醒、Copilot /models 列表尚未同步的 2–3 秒窗口内把 gemini-4-hydrogen 发到 /responses，报 400 unsupported_api_for_model；等后台同步完成、模型改走 openai-compatible 后重试即成功。",
+      "appliesTo": "OpenCode 2.3.0 + GitHub Copilot provider",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-hydrogen-2",
+      "modelId": "gemini-4-hydrogen",
+      "title": "bug(github-copilot): Gemini 4 models hit HTTP 400 on MCP union-type tool schemas in subagents and frequent empty stops on high-context turns",
+      "url": "https://github.com/can1357/oh-my-pi/issues/20198",
+      "kind": "issue",
+      "summary": "oh-my-pi 19.1.0 用 gemini-4-hydrogen 跑 scout 子代理时，MCP 工具 schema 里的 type 数组/anyOf 被 Gemini 兼容层拒为 400；同在 21.3 万 token 上下文的 Hydrogen/Neon-1M 还会返回空 stop，只能卸载 Grafana MCP 或换模型绕过。",
+      "appliesTo": "oh-my-pi 19.1.0 + GitHub Copilot（openai-completions）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-hydrogen-3",
+      "modelId": "gemini-4-hydrogen",
+      "title": "Support Gemini 4 Hydrogen (`gemini-4-hydrogen`) on `GoogleModel`",
+      "url": "https://github.com/pydantic/pydantic-ai/pull/13299",
+      "kind": "project",
+      "summary": "pydantic-ai 为 gemini-4-hydrogen 补支持：新增 xhigh 思考档（原先把 max/xhigh 都压到 HIGH），并修 thinking=False 会发 MINIMAL 被 400 拒绝的问题；实测 LOW/MEDIUM/HIGH/XHIGH 可用、MINIMAL 报错。",
+      "appliesTo": "pydantic-ai + Gemini API v1beta（gemini-4-hydrogen，2026-11-12 GA）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-neon-1",
+      "modelId": "gemini-4-neon",
+      "title": "gemini-4-neon streaming responses intermittently arrive with no content and no finish_reason",
+      "url": "https://github.com/orgs/community/discussions/213663",
+      "kind": "discussion",
+      "summary": "Copilot Pro+ 用户报告 gemini-4-neon 流式请求偶发 HTTP 200 但没有任何 content/reasoning/tool-call 增量，usage 却计入输出与推理 token，也没有 finish_reason，流以 [DONE] 正常结束；重试同一请求通常成功。",
+      "appliesTo": "GitHub Copilot 托管端点 /chat/completions（gemini-4-neon）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-neon-2",
+      "modelId": "gemini-4-neon",
+      "title": "No Gemini tokenizer in NATIVE_ENCODING: byteEstimate fallback over-counts ~70% on Chinese/HTML/code and triggers premature auto-compaction",
+      "url": "https://github.com/can1357/oh-my-pi/issues/20184",
+      "kind": "issue",
+      "summary": "oh-my-pi 缺少 Gemini 分词器，对 gemini-4-neon 的中文/HTML 内容按字节估算 token 高估约 70%，本地算出 36.5 万 token 触发自动压缩，而服务端实际只用了 21.4 万（54% 窗口）。",
+      "appliesTo": "oh-my-pi（gemini-4-neon，400k 上下文 + 90% 压缩阈值）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-gemini-4-neon-3",
+      "modelId": "gemini-4-neon",
+      "title": "feat(模型): 适配 Gemini 4 Neon",
+      "url": "https://github.com/Playa-Cyrene/Cyrene-Agent/pull/373",
+      "kind": "project",
+      "summary": "Cyrene-Agent 适配 gemini-4-neon：该型号仅付费层可用，思考四档 low/medium/high/xhigh、默认 high 且不能关闭，会拒绝 minimal；并明确 temperature/top_p/top_k 已移除，不应再发。",
+      "appliesTo": "Gemini API v1beta（gemini-4-neon，2026-11-18 GA，仅付费层）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-deepseek-v4-1-flash-1",
+      "modelId": "deepseek-v4-1-flash",
+      "title": "[FEATURE]: Go: serve DeepSeek V4.1 Flash 1214 build",
+      "url": "https://github.com/anomalyco/opencode/issues/71003",
+      "kind": "issue",
+      "summary": "OpenCode Go 与 models.dev 仍固定 2026-10-17 的 1017 构建；用户请求切换到 1214 或增加独立型号 ID，并希望服务元数据明确标出实际提供的 checkpoint，便于订阅者区分。",
+      "appliesTo": "OpenCode Go / models.dev（2026-12-14）",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "id": "exp-deepseek-v4-1-flash-2",
+      "modelId": "deepseek-v4-1-flash",
+      "title": "[Recipe] DeepSeek-V4.1-Flash: add the 1214 checkpoint as an opt-in variant",
+      "url": "https://github.com/vllm-project/vllm/pull/74276",
+      "kind": "project",
+      "summary": "vLLM recipes 为 1214 增加 fp8_1214 可选变体并复用 H100 offload 等硬件覆盖（vram_minimum_gb 614）；1017 仍保持默认，避免 Ascend 950DT overlay 以 1017 名称提供 1214 权重，且该 PR 未在硬件上实测 1214。",
+      "appliesTo": "vLLM recipes 的 DeepSeek-V4.1-Flash 模型配置（FP8 1214）",
+      "verifiedAt": "2026-12-15"
+    },
+    {
+      "id": "exp-deepseek-v4-pro-1",
+      "modelId": "deepseek-v4-pro",
+      "title": "[Bug]: DeepSeek V4 streaming tool calls leak DSML markup into arguments",
+      "url": "https://github.com/vllm-project/vllm/issues/53227",
+      "kind": "issue",
+      "summary": "vLLM 的 deepseek_v4 解析器在流式工具调用时把 DSML 标记漏进 arguments（非流式正常），tool_choice=auto 时还会发出空 {} 参数，导致 opencode、Claude Code 等流式 agent 调不动工具；定位到 _PARTIAL_PARAM_RE 贪婪匹配。",
+      "appliesTo": "vLLM + DeepSeek-V4-Pro（OpenAI 兼容 /chat/completions，stream=true）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-deepseek-v4-pro-2",
+      "modelId": "deepseek-v4-pro",
+      "title": "[Bug]: deepseek-v4-pro thinking/action inconsistency causes infinite tool-calling loop",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/37255",
+      "kind": "issue",
+      "summary": "Hermes Agent 接 deepseek-v4-pro 做 git push 任务，完成后模型在思考块里说该停了，动作却继续调 execute_code 空跑 100+ 次，直到触发迭代上限；作者归因于思考/动作不一致，建议简单任务省掉二次校验。",
+      "appliesTo": "Hermes Agent + deepseek-v4-pro（FinnA 兼容端点）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-deepseek-v4-pro-3",
+      "modelId": "deepseek-v4-pro",
+      "title": "[Bug]: PR #51726's >=160GiB tier captures MI300X (191.98 GiB), doubling max_num_batched_tokens and breaking KV cache init for DeepSeek-V4-Pro at 1M",
+      "url": "https://github.com/vllm-project/vllm/issues/53961",
+      "kind": "issue",
+      "summary": "vLLM #51726 把 >=160GiB 显存档的 max_num_batched_tokens 翻倍，MI300X（191.98 GiB）被误纳入，8 卡起 DeepSeek-V4-Pro 时 1M 上下文需 23.32 GiB KV cache、实得 13.41 GiB 而初始化失败。",
+      "appliesTo": "vLLM 0.26.1rc1 + 8×MI300X（ROCm 7.14，1M 上下文）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen4-max-1",
+      "modelId": "qwen4-max",
+      "title": "Comprehensive feedback on Qwen4-Max-Preview: latency, missing visual feedback loop, long-horizon project failures, and preview transparency gaps",
+      "url": "https://github.com/QwenLM/qwen-code/issues/17338",
+      "kind": "issue",
+      "summary": "实测 qwen4-max-preview：默认 xhigh 思考与回答共享 39 万 token 输出预算，首字延迟高；模型无法渲染页面自检，长任务跨文件错误累积，max_tokens 新语义还会截断答案。",
+      "appliesTo": "qwen4-max-preview（Qwen Chat / Qwen Code）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen4-max-2",
+      "modelId": "qwen4-max",
+      "title": "[Bug] 常驻约束被逐轮注入为独立 user 消息，模型逐轮重复同一段确认套话（上下文污染）",
+      "url": "https://github.com/QwenLM/qwen-code/issues/17129",
+      "kind": "issue",
+      "summary": "Qwen Code 0.27.3 配 qwen4-max 跑长会话时，常驻约束被每轮当作新 user 消息注入，模型连续九轮逐字重复同一句确认套话；报告者建议改为每会话一次或走 hook。",
+      "appliesTo": "qwen4-max + Qwen Code CLI 0.27.3（Windows）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen4-max-3",
+      "modelId": "qwen4-max",
+      "title": "fix(models): route Qwen4 family to DashScope multimodal API",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/4348",
+      "kind": "project",
+      "summary": "AgentScope-Java 的多模态识别只覆盖 qwen3.5–3.8，qwen4-max 请求被发往文本端点并报 HTTP 400 url error；把 qwen4 前缀加入检测后改走 multimodal 端点即恢复。",
+      "appliesTo": "AgentScope-Java 2.1.0-SNAPSHOT / DashScope 多模态端点",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen3-7-plus-1",
+      "modelId": "qwen3-7-plus",
+      "title": "fix: qwen3.7-plus should support multimodal (image/video) input",
+      "url": "https://github.com/QwenLM/qwen-code/issues/4802",
+      "kind": "issue",
+      "summary": "Qwen Code 模态表漏了 qwen3.7-plus，回落到 /^qwen/ 兜底被当纯文本，图片视频被降级为文本占位符；补上 image/video 与 vl_high_resolution_images 后恢复原生多模态。",
+      "appliesTo": "Qwen Code（DashScope 通道）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen3-7-plus-2",
+      "modelId": "qwen3-7-plus",
+      "title": "fix: add qwen3.7-plus context length metadata",
+      "url": "https://github.com/NousResearch/hermes-agent/pull/55477",
+      "kind": "project",
+      "summary": "Hermes 上下文表缺 qwen3.7-plus，回落到通用 qwen 规则的 131072，把 1M 窗口错误限制到约 131K；PR 显式写入 1000000，接第三方 Agent 时应核对这类元数据。",
+      "appliesTo": "Hermes Agent（NousResearch）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen3-8-flash-1",
+      "modelId": "qwen3-8-flash",
+      "title": "fix(core): add modality metadata for qwen3.8-flash and qwen3.8-plus",
+      "url": "https://github.com/QwenLM/qwen-code/pull/10195",
+      "kind": "project",
+      "summary": "qwen3.8-flash 因模态表只登记了 qwen3.8-max 被判为纯文本，read_file 读图会静默走 vision bridge——一次额外计费的模型调用，而非原生内联附件。",
+      "appliesTo": "Qwen Code（DashScope 通道）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen3-8-flash-2",
+      "modelId": "qwen3-8-flash",
+      "title": "fix(catalog): serve Yolo-Auto Qwen Flash at documented 256K window",
+      "url": "https://github.com/can1357/oh-my-pi/pull/12339",
+      "kind": "project",
+      "summary": "Yolo-Auto 的 /v1/models 不返回长度字段，qwen3.8-flash 回落到全局索引的 1M，但该部署实际只服务 262K，选择器显示错误；PR 加本地 262144 行修正。",
+      "appliesTo": "oh-my-pi + Yolo-Auto 兼容网关",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-qwen3-8-omni-flash-1",
+      "modelId": "qwen3-8-omni-flash",
+      "title": "Complete 0.25.0 with Qwen3.8 Omni Flash support",
+      "url": "https://github.com/Zhivex/zhivex-ai-sdk-py/pull/46",
+      "kind": "project",
+      "summary": "该 SDK 0.25.0 用 Responses 原生接入 qwen3.8-omni-flash 的图文音视频混合输入；实测 Omni 会拒收非用户媒体、输出音频和原生 JSON Schema，结构化输出需提示词兜底。",
+      "appliesTo": "zhivex-ai-sdk-py 0.25.0（Responses API）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-glm-5-4-1",
+      "modelId": "glm-5-4",
+      "title": "feat: add GLM-5.4 for Z.AI Coding Plan users",
+      "url": "https://github.com/openclaw/openclaw/pull/204522",
+      "kind": "project",
+      "summary": "GLM-5.4 仅向 Coding Plan 订阅者开放，1,048,576 上下文、131,072 输出；作者用真实 Key 逐档实测，发现 low 实际等同关闭思考、须映射到 medium，max 为默认档，并据此修正客户端的档位映射。",
+      "appliesTo": "Z.AI GLM Coding Plan / OpenClaw 2026.11",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-glm-5-4-2",
+      "modelId": "glm-5-4",
+      "title": "fix(ai): keep GLM reasoning in context on Z.ai hosts",
+      "url": "https://github.com/can1357/oh-my-pi/pull/22340",
+      "kind": "project",
+      "summary": "Z.ai 标准端点默认清除历史推理，只有 Coding Plan 与 GLM-5.4 起才保留；客户端未发 clear_thinking=false，4.7–5.3 多轮思考会被清空，修法是 GLM 4.7+ 请求显式带上该字段。",
+      "appliesTo": "Z.AI 标准 API / GLM 4.7–5.4 系列",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-glm-5-3-flash-1",
+      "modelId": "glm-5-3-flash",
+      "title": "[Fix] glm47: Let the tool grammar survive templates that ignore enable_thinking",
+      "url": "https://github.com/sgl-project/sglang/pull/48355",
+      "kind": "project",
+      "summary": "GLM-5.3-Flash 的模板忽略 enable_thinking、始终以 think-start 结尾；客户端若按 Qwen 习惯传 false，工具语法禁止 think-end，模型无法收尾，必然跑满 max_tokens、内容为空且不调用工具。",
+      "appliesTo": "SGLang glm47 工具语法 / GLM-5.3-Flash",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-glm-5-3-flash-2",
+      "modelId": "glm-5-3-flash",
+      "title": "[Bugfix][SM70] Dense prefill availability check must not require bound resources",
+      "url": "https://github.com/1CatAI/1Cat-vLLM/pull/1548",
+      "kind": "project",
+      "summary": "8×V100、TP8 的 1Cat-vLLM 1.5.3 启动 GLM-5.3-Flash 报 Flash-V100 resources must be bound before execution；MLA prefill 在资源绑定前调用绑定算子，改为回退已加载算子后成功。",
+      "appliesTo": "1Cat-vLLM 1.5.3 + V100（SM70）/ GLM-5.3-Flash NVFP4",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-glm-5-3-flash-3",
+      "modelId": "glm-5-3-flash",
+      "title": "GLM-5.3-Flash",
+      "url": "https://github.com/shoestring-dev/strixfold/blob/89dd6b715f69d6d56035bcca03f87a040d91db54/docs/recipes/glm-5.3-flash.md",
+      "kind": "project",
+      "summary": "GLM-5.3-Flash 部署配方：两卡 CUDA 或 256GB Mac 的 MLX 4bit 路线，官方 FP8 外还列 EXL3/TR3 量化；没有 FP8 prompt kernel，--prefill-fp8 会被拒绝，两 rank 须用同一 checkpoint。",
+      "appliesTo": "GLM-5.3-Flash FP8/EXL3，2×CUDA 或 256GB Apple Silicon",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-glm-5-3-flashx-1",
+      "modelId": "glm-5-3-flashx",
+      "title": "GLM 5.3 FlashX 上线 Vercel AI Gateway：给 Coding Agent 用的高速推理档 (GLM 5.3 FlashX Lands on Vercel AI Gateway)",
+      "url": "https://github.com/sou350121/Agent-Playbook/blob/main/theory/03-engineering/glm_53_flashx_vercel_ai_gateway_deep_dive.md",
+      "kind": "experience",
+      "summary": "作者对照 Vercel AI Gateway 实测：FlashX 的 P50 吞吐 143 tps 反低于 Flash 的 148 tps，官方 200 tps 是标称峰值；价格贵约 5 倍，建议先用真实负载 A/B，别假设它更快。",
+      "appliesTo": "Vercel AI Gateway zai/glm-5.3-flashx（2026-09）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-glm-5-3-flashx-2",
+      "modelId": "glm-5-3-flashx",
+      "title": "fix(billing): add GLM-5.4 and GLM-5.3-FlashX fallback pricing",
+      "url": "https://github.com/Wei-Shaw/sub2api/pull/9322",
+      "kind": "project",
+      "summary": "兜底价表用子串匹配，glm-5.3-flashx 被误命中 glm-5.3-flash 的 $0.15/$0.50，而官方价为 $0.37/$1.25，少收约 60%；修复是把 flashx 精确分支排在 flash 之前，并补回归测试。",
+      "appliesTo": "sub2api 兜底价表 / Z.ai 2026-12 价目",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-kimi-k3-1-pro-1",
+      "modelId": "kimi-k3-1-pro",
+      "title": "[Bug] Codex 经聚合代理调用 Kimi k3.1-pro：新会话携带大量应用工具定义时返回 256K 上限 403",
+      "url": "https://github.com/farion1231/cc-switch/issues/8946",
+      "kind": "issue",
+      "summary": "CC Switch 4.0.21 聚合代理 + Codex 调 kimi-k3.1-pro，新会话带大量应用工具定义时反复 403，上游报套餐仅支持到 256K，1M 需更高档 Kimi Code 套餐。",
+      "appliesTo": "Kimi For Coding 套餐 + CC Switch 4.0.21 聚合代理",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-kimi-k3-1-pro-2",
+      "modelId": "kimi-k3-1-pro",
+      "title": "feat(models): onboard Kimi K3.1 Pro and K3.1 Pro Highspeed",
+      "url": "https://github.com/rlaope/oh-my-hermes/pull/2266",
+      "kind": "project",
+      "summary": "两个 K3.1 型号此前只被识别为 kimi 却无价格行，medium/xhigh 被原样透传而 API 只接受 low/high/max；PR 补上 2/10 与 4/20 美元每百万 token 的价格并映射档位。",
+      "appliesTo": "oh-my-hermes（Kimi API 2026-10）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-kimi-k3-1-pro-3",
+      "modelId": "kimi-k3-1-pro",
+      "title": "Kimi-K3.1-Pro",
+      "url": "https://github.com/flitai-io/gpuworks/blob/8b228a3b0edc3985acbfd1083b54475ef0e14c87/internal/server/inferencecatalog/seed/catalog/models/moonshotai/kimi-k3.1-pro/README.zh-CN.md",
+      "kind": "project",
+      "summary": "该部署说明给出 K3.1 Pro 的 SGLang/vLLM 首发镜像与硬件档位：24 层 MLA 加 top-2048 稀疏索引、路由专家 MXFP4（约 1.56TB）、1M 上下文；平台 runner 和更早镜像都加载不了。",
+      "appliesTo": "SGLang dev-kimi-k31-pro / vLLM kimi-k31 镜像",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-kimi-k3-1-pro-highspeed-1",
+      "modelId": "kimi-k3-1-pro-highspeed",
+      "title": "[Bug]: moonshot/kimi-k3.1-pro-highspeed missing from cost map",
+      "url": "https://github.com/BerriAI/litellm/issues/50521",
+      "kind": "issue",
+      "summary": "LiteLLM 1.108.2 成本表缺 kimi-k3.1-pro-highspeed，调用成功但 response_cost 返回 None；帖中给出 4/20 美元每百万 token 的价格，并提醒别照抄 batch 价。",
+      "appliesTo": "LiteLLM 1.108.2 / Moonshot API",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-kimi-k3-1-pro-highspeed-2",
+      "modelId": "kimi-k3-1-pro-highspeed",
+      "title": "feat(模型): 适配 Kimi K3.1 Pro 与 K3.1 Pro Highspeed",
+      "url": "https://github.com/Playa-Cyrene/Cyrene-Agent/pull/251",
+      "kind": "project",
+      "summary": "Highspeed 始终开启思考、无法关闭，effort 只有 low/high/max；旧的 /^kimi-k3/ 前缀规则不覆盖 kimi-k3.1-*，结构化输出会掉进提示词 JSON 回退，PR 按完整型号名修正。",
+      "appliesTo": "Cyrene-Agent（Kimi API 2026-10）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-minimax-m4-1",
+      "modelId": "minimax-m4",
+      "title": "[Bug]: Provider probe always fails on thinking-first Anthropic-compatible endpoints — the one-token budget triggers an orphan content_block_stop (MiniMax-M4)",
+      "url": "https://github.com/TokenRhythm/opensquilla/issues/2100",
+      "kind": "issue",
+      "summary": "MiniMax-M4 走 Coding Plan 的 Anthropic 端点时，探针 max_tokens=1 让隐藏思考块缺 content_block_start、只发 content_block_stop，被判 invalid_stream_frame，界面误报流式格式不支持；真实聊天正常，预算提到 16 即恢复。",
+      "appliesTo": "OpenSquilla 0.5.8 / MiniMax Coding Plan Anthropic 端点",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-minimax-m4-2",
+      "modelId": "minimax-m4",
+      "title": "fix(pi): 修复 MiniMax M4 直连的思考档位与默认值",
+      "url": "https://github.com/makecindy/cindy/pull/16455",
+      "kind": "project",
+      "summary": "MiniMax M4 直连有五档推理强度，请求却走旧式思考预算、缺 output_config.effort；修复改为 thinking.type=adaptive 加 low/medium/high/xhigh/max，默认 max，覆盖大陆/国际两区。",
+      "appliesTo": "Cindy Pi / MiniMax M4 官方直连（大陆与国际区）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-minimax-m3-1-flash-1",
+      "modelId": "minimax-m3-1-flash",
+      "title": "Eval bug: minimax-m3: build_moe_ffn() drops the per-expert NVFP4 scale → garbled output (M3.1 Flash)",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/31063",
+      "kind": "issue",
+      "summary": "MiniMax-M3.1-Flash 转 GGUF 后输出乱码；build_moe_ffn() 未传 per-expert scale，NVFP4 专家权重被放大 global_scale≈15123 倍并淹没残差。补参数后 60 层 Q2_K 正常，prefill 3.59、decode 5.12 t/s。",
+      "appliesTo": "llama.cpp master（2026-10）/ MiniMax-M3.1-Flash NVFP4 GGUF",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-minimax-m3-1-flash-2",
+      "modelId": "minimax-m3-1-flash",
+      "title": "[Bug]: MiniMax M3.1 GA id fix (#176955) still unreleased in v2026.10.10 — shipped build keeps the Preview-only id check, so MiniMax-M3.1-Flash resolves to adaptive-only and output_config.effort never reaches the wire",
+      "url": "https://github.com/openclaw/openclaw/issues/192201",
+      "kind": "issue",
+      "summary": "v2026.10.10 仍只认 MiniMax-M3.1-Flash-Preview，GA id 落回 adaptive-only，output_config.effort 从不发出，五档推理形同虚设；作者核对 npm 产物确认修复未进发布分支，只能每次更新后手动改 id 检查。",
+      "appliesTo": "OpenClaw v2026.10.10（MiniMax-M3.1-Flash GA id）",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-minimax-m3-1-flash-3",
+      "modelId": "minimax-m3-1-flash",
+      "title": "MiniMax-M3.1-Flash on Metal (one 256 GB M5 Ultra)",
+      "url": "https://github.com/ashhart/tensorfold/blob/3661a4281425a71eb5f2a56922f0f2a33e5f4f17/docs/recipes/minimax-m3.1-flash.md",
+      "kind": "experience",
+      "summary": "单台 256GB M5 Ultra 用 MLX 3/4bit 社区量化跑 428B-A23B 的 M3.1-Flash；官方 NVFP4/MXFP8 权重约 248GB 装不下，须设 MINIMAX_LOAD_LIMIT_GB=226，mix256k 可开 147k 上下文，decode 约 44–56 t/s。",
+      "appliesTo": "TensorFold / Apple M5 Ultra 256GB（macOS 27）",
+      "verifiedAt": "2026-12-10"
+    }
+  ]
+}

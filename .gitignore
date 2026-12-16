@@ -1,0 +1,10 @@
+node_modules/
+dist/
+infra/cdk.out/
+infra/node_modules/
+infra/cdk-outputs.json
+*.tsbuildinfo
+.env
+.env.*
+.DS_Store
+.vscode/*.log
